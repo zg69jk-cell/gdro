@@ -1,8 +1,8 @@
 import requests
 import time
 
-API_KEY = "YOUR_API_KEY"
-CX = "YOUR_SEARCH_ENGINE_ID"
+API_KEY = "AIzaSyDt_IUXezD1SLMFH8eh9fsfQMFruMBoNWs"
+CX = "[95626976302-3l4siucdjctvjpemsufn0ua9id3n7ofe.apps.googleusercontent.com](http://95626976302-3l4siucdjctvjpemsufn0ua9id3n7ofe.apps.googleusercontent.com/)"
 
 def google_search(query, api_key, cx, num_results=10):
     url = "https://www.googleapis.com/customsearch/v1"
